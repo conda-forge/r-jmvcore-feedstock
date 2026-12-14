@@ -3,7 +3,7 @@
 
 package:
   name: r-jmvcore
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e78afd2ad6fb50eba9931432376f9a947f9123670bc8efec33ca7c663d01e7f2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
